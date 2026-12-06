@@ -49,7 +49,7 @@ Lessons built with them: [Book of Artifacts](https://github.com/Wamikmk/book-of-
 
 ### Stack
 
-Python · pandas · NumPy · scikit-learn · statsmodels · Pydantic · FastAPI · Flask · SQLAlchemy · SQL · Claude API · React · TypeScript · Git
+Python · pandas · NumPy · scikit-learn · statsmodels · Pydantic · FastAPI · Flask · SQLAlchemy · SQL · Claude API · HTML · CSS · JavaScript · Git
 
 ### How I work
 
