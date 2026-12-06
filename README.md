@@ -1,6 +1,6 @@
 ## Hi, I'm Wamiq
 
-Final-year BS in Data Science and Applications at IIT Madras (graduating December 2026), and a Data and AI intern working on ML and gen AI.
+Final-year BS in Data Science and Applications at IIT Madras (graduating December 2026), and a Data and AI Intern at Syngenta, Pune, working on ML and gen AI.
 
 I build LLM systems where **the model observes and the code decides**, plus apps that teach hard ideas by letting you play with them.
 
@@ -14,8 +14,8 @@ I build LLM systems where **the model observes and the code decides**, plus apps
 |---|---|---|
 | **Neuron Quest** | Neural networks from zero: fit a line by hand, then build a network that reads handwriting | [Play](https://neuron-quest.netlify.app) |
 | **Function Quest** | A reward-driven game that shows what a function graph really is, from first principles | [Play](https://function-quest-wamik.netlify.app) |
-| **Hush** | A stealth game in the dark: map the room with sound pings and avoid hunters that track noise | [Play](https://hush-see-with-sound.netlify.app) |
-| **Naqash** | Turn waste paper into Kashmiri papier-mache, paint old motifs, restore a Srinagar workshop | [Play](https://naqash-game.netlify.app) · [Code](https://github.com/Wamikmk/naqash) |
+| **Naqash** | Turn waste paper into Kashmiri papier-mache, paint old motifs, restore a Srinagar workshop | [Play](https://naqash.bayesian-soul.workers.dev) · [Code](https://github.com/Wamikmk/naqash) |
+| **Name Creatures** | Type any name and watch it hatch a creature of its own | [Play](https://claude.ai/artifact/SNPCwdh66Xfqyudw9uzYfF) |
 
 ---
 
